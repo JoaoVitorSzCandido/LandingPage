@@ -18,8 +18,6 @@ As referências foram analisadas como princípios, sem copiar identidade, textos
 
 ## Executar
 
-No Replit, abra a prévia da landing page; o fluxo configurado injeta as variáveis necessárias.
-
 Para executar o Vite manualmente na raiz do workspace:
 
 ```sh
